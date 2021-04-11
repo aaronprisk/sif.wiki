@@ -1,7 +1,8 @@
 # Welcome to the SIF wiki!
-**Last Updated 4/10/2021**
+**Last Updated 4/11/2021**
 
 ### What Works
+- Simple install script
 - Automatic VM failover and migration in host failure scenario.
 - SystemD service for starting, stopping and managing SIF Watcher.
 - Logging of failover and important events.
@@ -14,4 +15,4 @@ VMs with disk caching enabled fail to live migrate back to source host due to vi
 - Additional preflight checks in failover scenario
 - Automatic XML dumps
 - Manual failover function
-- Simple install script
+
