@@ -15,4 +15,4 @@ VMs with disk caching enabled fail to live migrate back to source host due to vi
 - Additional preflight checks in failover scenario
 - Automatic XML dumps
 - Manual failover function
-
+- Email Alerting
