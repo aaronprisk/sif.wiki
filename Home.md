@@ -1,5 +1,5 @@
 # Welcome to the SIF wiki!
-**Last Updated 4/13/2021**
+**Last Updated 4/30/2021**
 
 Here you can find additional information about the SIF Project such as best practices, current features and future roadmaps.
 Be sure to check out the [FAQ](https://github.com/aaronprisk/sif/wiki/FAQ) page for commonly asked questions!
@@ -10,6 +10,8 @@ Be sure to check out the [FAQ](https://github.com/aaronprisk/sif/wiki/FAQ) page 
 - Automatic live migration after host restoration. 
 - SystemD service for starting, stopping and managing SIF Watcher.
 - Logging of failover and important events.
+- Automatic nightly XML dumps.
+- Manual/Planned failover function.
 
 ### Best Practices
 - **Disk Caching** - Setting your VM's disk caching method to "none" is recommended. 
@@ -23,7 +25,9 @@ VMs with disk caching enabled will fail to live migrate back to source host due 
 192.168.1.11    host2
 ```
 ### What's Coming Next
-- Automatic XML dumps
 - Additional pre-flight checks in failover scenarios.
-- Manual/Planned failover function
 - Email Alerting
+
+### Video Introduction
+Check out a short video introduction to how SIF works and a live demonstration:
+https://www.youtube.com/watch?v=4FKv2uxg7K8
